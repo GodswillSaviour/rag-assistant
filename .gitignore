@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector database
+chroma_db/
+
+# Editor settings
+.vscode/
+
+# Testing cache
+.pytest_cache/
+.ruff_cache/

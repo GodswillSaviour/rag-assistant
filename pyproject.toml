@@ -1,0 +1,23 @@
+[project]
+name = "rag-assistant"
+version = "0.1.0"
+description = "A conversational RAG-powered customer support assistant with retrieval, generation and performance evaluation."
+readme = "README.md"
+authors = [
+    { name = "Igoy Godswill", email = "godswillsaviour89@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.165.1",
+    "gradio>=6.33.0",
+    "langchain-core>=1.8.5",
+    "langchain-openai>=1.8.5",
+    "langchain-text-splitters>=1.2.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "uvicorn>=0.55.0",
+]
+
+
